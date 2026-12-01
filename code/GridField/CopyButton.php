@@ -4,7 +4,6 @@ namespace Unisolutions\GridField;
 
 # Not imported: framework 6 only (framework 4/5 have SilverStripe\ORM\ValidationException).
 # The class is resolved at runtime instead, see validationExceptionClass().
-//use SilverStripe\Core\Validation\ValidationException;
 use SilverStripe\Control\Controller;
 use SilverStripe\Control\HTTPResponse;
 use SilverStripe\Forms\GridField\AbstractGridFieldComponent;

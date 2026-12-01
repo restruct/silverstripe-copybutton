@@ -135,7 +135,6 @@ class CopyButton extends AbstractGridFieldComponent implements GridField_ColumnP
             # `classNames` is action-menu data, not an HTML attribute: set here it also rendered as a
             # literal classnames="..." attribute on the column button (#6). getExtraData() adds it
             # to the menu data instead.
-            //->setAttribute('classNames', 'font-icon-plus')
             ->setAttribute('title', $title)
             ->setDescription(_t('GridAction.COPY_DESCRIPTION', 'Copy'))
             ->setAttribute('aria-label', $title);
@@ -173,7 +172,6 @@ class CopyButton extends AbstractGridFieldComponent implements GridField_ColumnP
             if (!$clone || $clone->ID < 1) {
                 # Passing E_USER_ERROR to trigger_error()/user_error() is deprecated as of PHP 8.4,
                 # which the Silverstripe 6 line runs on. An exception halts the request the same way.
-                //user_error("Error Duplicating!", E_USER_ERROR);
                 throw new RuntimeException('Error duplicating record ' . get_class($item) . '#' . $item->ID);
             }
 
